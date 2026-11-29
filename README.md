@@ -4,14 +4,14 @@
 
 I build software, break things, and explore how systems work beneath the surface.
 
-### 🎯 Interests
+### Main Interests
 
-- 🛡️ Penetration Testing & Red Teaming
-- ⚙️ Backend Engineering
-- 🌐 Systems & Networking
-- ⛓️ Blockchain & Web3
+- Penetration Testing & Red Teaming
+- Backend Engineering
+- Systems & Networking
+- Blockchain & Web3
 
-### 🧰 Tech & Tools
+### Tech & Tools
 
 **Hacking**
 <p align="left">
@@ -43,13 +43,13 @@ I build software, break things, and explore how systems work beneath the surface
   <img src="https://img.shields.io/badge/Obsidian-483699?style=for-the-badge&logo=obsidian&logoColor=white" />
 </p>
 
-### 🧠 Beyond Tech
+### Beyond Tech
 
-- 🏛️ **Western Philosophy**
-- 📜 **Ethiopian & Oromo History** - 16th century expansion, zemene mesafint and the era of menelik and H/S etc.
-- ✝️ **Reformed Theology** - calvinism, westminster 1647, systematic and covenant theology etc.
+- **Western Philosophy**
+- **Ethiopian & Oromo History** - 16th century expansion, zemene mesafint and the era of menelik and H/S etc.
+- **Reformed Theology** - calvinism, westminster 1647, systematic and covenant theology etc.
 
-### 🏴‍☠️ Platforms
+### Platforms
 
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/nazunazu)
 [![Hack The Box](https://img.shields.io/badge/Hack_The_Box-111927?style=flat&logo=hackthebox&logoColor=9FEF00)](https://www.hackthebox.com/)
