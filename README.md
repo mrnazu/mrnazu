@@ -1,42 +1,58 @@
-<p align="center">
-  <img src="https://github.com/thompsonemerson/thompsonemerson/raw/master/cover-thompson.png" height="200"/>
-</p>
-<hr>
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px"> I'm Samuel</h1>
-<h3 align="center">Software Engineer (Backend) and Pentester</h3>
-<h4 align="center">NodeJS | Solidity | Burp Suite | THM | HTB | BugCrowd | RootMe | VulnHub</h4>
-<hr>
-<a target="_blank" align="center">
-  <img align="right" top="500" height="300" width="400" alt="GIF" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif">
-</a>
+# Hi, I'm Samuel (NAZU) 👋
 
-- 🔭 I’m currently Working on Software Engineering which is Developing valuable Software | CyberSecurity Researching | Bug Hunting
+**Hacker | Backend Software Engineer**
 
-- 🤝 I’m available for Freelancing | Project | Startup.
+I build software, break things, and explore how systems work beneath the surface.
 
-- 🌱 I’m currently working on [Token Exchange Platform](https://github.com/mrnazu/token-exchange-platform), [Account Takeover Lab](https://github.com/mrnazu/account-takeover-lab) and learning Web3, Blockchain and Smart Contract Hacking
+### 🎯 Interests
 
-- 📝 I regularly write articles on [Medium.com](https://mrnazu.medium.com/)
+- 🛡️ Penetration Testing & Red Teaming
+- ⚙️ Backend Engineering
+- 🌐 Systems & Networking
+- ⛓️ Blockchain & Web3
 
-- 💬 Ask me about Web Security/Hacking | Secure Coding
+### 🧰 Tech & Tools
 
-<br/>
-<h3 align="center" > <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" height="30" style="margin-right: 10px;"></h3>
-
-<h3 align="center">Languages and Tools</h3>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,solidity,c,bash,linux,git,github,githubactions,docker,vim,vercel,md,postman" />
-  </a>
+**Hacking**
+<p align="left">
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Nuclei-6E40C9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge" />
 </p>
 
-<br>
-
-**:zap: GitHub Profile Stats**
-<p align="center">
-<a href="https://github.com/mrnazu">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=mrnazu&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mrnazu&layout=compact&langs_count=8&theme=algolia"/>
-</a>
+**Languages & Development**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,python,solidity,c,cpp,git,postman" alt="Node.js, Python, Solidity, C, C++, Git and Postman" />
 </p>
-<img src="https://komarev.com/ghpvc/?username=mrnazu" alt="mrnazu"/>
+
+**Networking & Virtualization**
+<p align="left">
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/GNS3-34495E?style=for-the-badge" />
+  <img src="https://skillicons.dev/icons?i=docker" />
+</p>
+
+**Productivity & Environment**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white" />
+  <img src="https://img.shields.io/badge/Obsidian-483699?style=for-the-badge&logo=obsidian&logoColor=white" />
+</p>
+
+### 🧠 Beyond Tech
+
+- 🏛️ **Western Philosophy**
+- 📜 **Ethiopian & Oromo History** - 16th century expansion, zemene mesafint and the era of menelik and H/S etc.
+- ✝️ **Reformed Theology** - calvinism, westminster 1647, systematic and covenant theology etc.
+
+### 🏴‍☠️ Platforms
+
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/nazunazu)
+[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-111927?style=flat&logo=hackthebox&logoColor=9FEF00)](https://www.hackthebox.com/)
+[![Bugcrowd](https://img.shields.io/badge/Bugcrowd-F26822?style=flat&logo=bugcrowd&logoColor=white)](https://bugcrowd.com/)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white)](https://medium.com/@mrnazu)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2D333B?style=flat&logo=googlechrome&logoColor=white)](https://google.com/)
