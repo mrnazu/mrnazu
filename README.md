@@ -46,7 +46,7 @@ I build software, break things, and explore how systems work beneath the surface
 ### Beyond Tech
 
 - **Western Philosophy**
-- **Ethiopian & Oromo History** - 16th century expansion, zemene mesafint and the era of menelik and H/S etc.
+- **Ethiopian History** - 16th century expansion, zemene mesafint etc.
 - **Reformed Theology** - calvinism, westminster 1647, systematic and covenant theology etc.
 
 ### Platforms
